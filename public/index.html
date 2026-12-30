@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LinkPulse</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/assets/chart.js"></script>
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><i aria-hidden="true"></i>LinkPulse</div>
+    <nav>
+      <button id="shortenTab" aria-pressed="true">Acortador</button>
+      <button id="statsTab" aria-pressed="false">Analíticas</button>
+    </nav>
+  </header>
+  <main>
+    <section id="shortener">
+      <h1>Acorta tu enlace<span>.</span></h1>
+      <form id="create">
+        <label for="url">URL de destino</label>
+        <input id="url" type="url" placeholder="https://ejemplo.com/tu-enlace" maxlength="2048" required>
+        <label for="alias">Alias personalizado <small>Opcional</small></label>
+        <input id="alias" placeholder="mi-enlace" maxlength="48" pattern="[a-zA-Z0-9_\-]+">
+        <button class="primary">Acortar enlace <span aria-hidden="true">→</span></button>
+      </form>
+      <div id="result" hidden>
+        <a id="link" target="_blank" rel="noopener"></a>
+        <button id="copy">Copiar</button>
+        <button id="inspect">Ver analíticas</button>
+      </div>
+    </section>
+    <section id="dashboard" hidden>
+      <h1>Analíticas<span>.</span></h1>
+      <form id="search">
+        <label for="code">Código o enlace corto</label>
+        <input id="code" placeholder="mi-enlace" required>
+        <button class="primary">Consultar</button>
+      </form>
+      <div id="report" hidden>
+        <article><small>Clics totales</small><strong id="total"></strong><p id="target"></p></article>
+        <article><h2>Últimos 7 días · UTC</h2><canvas id="days"></canvas></article>
+        <article><h2>Dispositivos</h2><canvas id="devices"></canvas><p id="empty">Todavía no hay clics.</p></article>
+      </div>
+    </section>
+    <p id="message" role="status"></p>
+  </main>
+</body>
+</html>
