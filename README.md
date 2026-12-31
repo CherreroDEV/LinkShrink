@@ -2,6 +2,10 @@
 
 LinkPulse acorta URLs y muestra los clics de cada enlace. El panel acepta el código o la URL corta completa.
 
+## Capturas
+
+_Pendientes de añadir._
+
 ## Arranque local
 
 Usa Node.js 24 LTS y npm. Desde la raíz del proyecto, instala las dependencias con `npm install`. En PowerShell puedes usar `npm.cmd`.
