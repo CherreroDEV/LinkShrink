@@ -18,7 +18,7 @@ export function shorten(db) {
     const { url, alias } = req.body ?? {};
     const target = destination(url, origin);
     if (target && new URL(target).host === req.get('host').toLowerCase()) {
-      return res.status(400).json({ error: 'El destino apunta a LinkPulse.' });
+      return res.status(400).json({ error: 'El destino apunta a LinkShrink.' });
     }
     if (!target) return res.status(400).json({ error: 'Introduce una URL HTTP o HTTPS externa válida.' });
     if (alias !== undefined && (typeof alias !== 'string' ||

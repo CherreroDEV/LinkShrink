@@ -6,7 +6,7 @@ import { rateLimit } from 'express-rate-limit';
 import { analytics } from './analytics.js';
 
 const app = express();
-const db = initialize(new Database('linkpulse.db'));
+const db = initialize(new Database('linkshrink.db'));
 const port = Number(process.env.PORT || 3000);
 
 app.use(express.static('public'));
@@ -33,4 +33,4 @@ app.use((error, req, res, next) => {
   res.status(500).json({ error: 'Error interno.' });
 });
 
-app.listen(port, () => console.log(`LinkPulse http://localhost:${port}`));
+app.listen(port, () => console.log(`LinkShrink http://localhost:${port}`));

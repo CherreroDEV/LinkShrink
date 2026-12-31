@@ -1,6 +1,6 @@
-# LinkPulse
+# LinkShrink
 
-LinkPulse acorta URLs y muestra los clics de cada enlace. El panel acepta el código o la URL corta completa.
+LinkShrink acorta URLs y muestra los clics de cada enlace. El panel acepta el código o la URL corta completa.
 
 ## Capturas
 
@@ -10,7 +10,7 @@ _Pendientes de añadir._
 
 Usa Node.js 24 LTS y npm. Desde la raíz del proyecto, instala las dependencias con `npm install`. En PowerShell puedes usar `npm.cmd`.
 
-Ejecuta `npm start` para iniciar la API y el frontend en un solo proceso. Abre [http://localhost:3000](http://localhost:3000). El servidor crea `linkpulse.db` al arrancar.
+Ejecuta `npm start` para iniciar la API y el frontend en un solo proceso. Abre [http://localhost:3000](http://localhost:3000). El servidor crea `linkshrink.db` al arrancar.
 
 `PORT` cambia el puerto de escucha. En un despliegue con dominio público, configura `PUBLIC_ORIGIN` con el origen completo, por ejemplo `https://l.ejemplo.com`. Por defecto, el servidor usa el protocolo y el host de la solicitud.
 
