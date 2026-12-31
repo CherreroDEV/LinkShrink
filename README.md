@@ -4,7 +4,9 @@ LinkShrink acorta URLs y muestra los clics de cada enlace. El panel acepta el c√
 
 ## Capturas
 
-_Pendientes de a√±adir._
+<img width="933" height="703" alt="image" src="https://github.com/user-attachments/assets/b1e7b457-33e3-4ec4-858e-6fa53769eeb4" />
+<img width="946" height="905" alt="image" src="https://github.com/user-attachments/assets/a291791f-d1f9-4870-a7cf-c24ef1cde361" />
+
 
 ## Arranque local
 
