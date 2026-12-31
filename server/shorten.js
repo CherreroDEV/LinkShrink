@@ -20,10 +20,10 @@ export function shorten(db) {
     if (target && new URL(target).host === req.get('host').toLowerCase()) {
       return res.status(400).json({ error: 'El destino apunta a LinkPulse.' });
     }
-    if (!target) return res.status(400).json({ error: 'Introduce una URL HTTP o HTTPS externa vÃ¡lida.' });
+    if (!target) return res.status(400).json({ error: 'Introduce una URL HTTP o HTTPS externa válida.' });
     if (alias !== undefined && (typeof alias !== 'string' ||
         !/^[a-z0-9_-]{1,48}$/i.test(alias) || reserved.has(alias.toLowerCase()))) {
-      return res.status(400).json({ error: 'Usa entre 1 y 48 letras, nÃºmeros, guiones o guiones bajos y evita nombres reservados.' });
+      return res.status(400).json({ error: 'Usa entre 1 y 48 letras, números, guiones o guiones bajos y evita nombres reservados.' });
     }
     for (let attempt = 0; attempt < 10; attempt++) {
       const code = alias ?? Array.from({ length: 6 }, () => alphabet[randomInt(alphabet.length)]).join('');
