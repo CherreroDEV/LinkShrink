@@ -3,3 +3,11 @@ node_modules/
 *.db-*
 .env
 npm-debug.log*
+*.sqlite
+*.sqlite-*
+dist/
+build/
+.idea/
+.DS_Store
+*.log
+*.tmp
